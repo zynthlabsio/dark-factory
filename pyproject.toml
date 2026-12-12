@@ -1,0 +1,8 @@
+[project]
+name = "dark-factory"
+version = "0.1.0"
+description = "Dark Factory 4-seat BAND SDK factory (driver/planner/builder/checker)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "band-sdk[langgraph]==9.3.1",
+]
